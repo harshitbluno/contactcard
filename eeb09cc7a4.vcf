@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Sharma;Rahul;;;
+FN:Rahul Sharma
+ORG:Acme
+TITLE:Product Manager
+TEL;TYPE=CELL:+919876543210
+EMAIL;TYPE=WORK:rahul@acme.com
+END:VCARD
